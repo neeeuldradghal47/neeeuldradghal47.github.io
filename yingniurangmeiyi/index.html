@@ -1,0 +1,1047 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>影牛官方官网首页_影牛品牌光影解决方案_影牛智能影视设备</title>
+<meta name="description" content="影牛官方官网首页，聚焦影牛品牌光影解决方案与智能影视设备，提供影牛投影产品、影牛智能调光系统、影牛工程案例与影牛售后支持。">
+<meta name="keywords" content="影牛官方官网首页,影牛品牌,影牛投影,影牛智能影视设备,影牛光影解决方案">
+<meta name="author" content="影牛官方">
+<meta name="theme-color" content="#1b2a4a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#14203a;
+  --ink-2:#22335c;
+  --brand:#2f6df6;
+  --brand-2:#5b8dff;
+  --accent:#ffb02e;
+  --accent-2:#ff7a45;
+  --paper:#f4f6fb;
+  --paper-2:#e9eef9;
+  --card:#ffffff;
+  --text:#26324b;
+  --muted:#5d6b86;
+  --line:#d8e0f0;
+  --ok:#1f9d6a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,32,58,.10);
+  --shadow-lg:0 18px 46px rgba(20,32,58,.18);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--text);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{color:var(--ink);line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.15em}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:linear-gradient(180deg,rgba(27,42,74,.98),rgba(20,32,58,.94));
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid rgba(255,255,255,.10);
+}
+.bar{display:flex;align-items:center;gap:1rem;min-height:66px}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  color:#fff;font-weight:800;font-size:1.22rem;letter-spacing:.06em;
+  text-decoration:none;white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#0e1730;font-size:.86rem;font-weight:900;
+  box-shadow:0 4px 14px rgba(47,109,246,.5);
+}
+.logo:hover{text-decoration:none;opacity:.92}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;list-style:none;margin:0;padding:0;gap:.2rem;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.5rem .78rem;border-radius:10px;
+  color:#dbe4f7;font-size:.95rem;font-weight:500;text-decoration:none;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:rgba(255,255,255,.14);color:#fff}
+nav.main a.active{background:var(--brand);color:#fff}
+.menu-btn{
+  display:none;margin-left:auto;background:rgba(255,255,255,.12);color:#fff;
+  border:1px solid rgba(255,255,255,.22);border-radius:10px;
+  padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.menu-btn:hover{background:rgba(255,255,255,.2)}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(1100px 520px at 82% -10%,rgba(47,109,246,.65),transparent 62%),
+    radial-gradient(760px 420px at 6% 108%,rgba(255,176,46,.34),transparent 60%),
+    linear-gradient(160deg,#16233f 0%,#1d2f57 52%,#14203a 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:100% 46px;pointer-events:none;opacity:.7;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.08fr .92fr;gap:2.2rem;align-items:center;
+  padding:clamp(2.4rem,5vw,4.6rem) 0 clamp(2.6rem,6vw,5rem);
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);
+  color:#ffe6b8;font-size:.82rem;letter-spacing:.12em;
+  padding:.35rem .85rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero h1{color:#fff;font-size:clamp(1.9rem,4.4vw,3.05rem);letter-spacing:.02em}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p.lead{color:#cfdaf2;font-size:clamp(1rem,1.5vw,1.12rem);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.4rem 0 .6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+  text-decoration:none;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 26px rgba(47,109,246,.42)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(47,109,246,.55);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.38)}
+.btn-ghost:hover{background:rgba(255,255,255,.18);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.16)}
+.hero-stats div{min-width:96px}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.84rem;color:#a9b8d6}
+.hero-art{
+  position:relative;border-radius:22px;overflow:hidden;
+  border:1px solid rgba(255,255,255,.16);
+  box-shadow:var(--shadow-lg);background:#0f1a33;
+}
+.hero-art img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .6s}
+.hero-art:hover img{transform:scale(1.05)}
+.hero-art figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.9rem 1rem;
+  background:linear-gradient(transparent,rgba(9,16,32,.88));
+  color:#e6edff;font-size:.86rem;
+}
+.badge-float{
+  position:absolute;top:1rem;left:1rem;z-index:2;
+  background:rgba(255,255,255,.94);color:var(--ink);
+  font-size:.8rem;font-weight:700;padding:.34rem .8rem;border-radius:999px;
+  box-shadow:var(--shadow);
+}
+
+/* Ticker */
+.ticker{background:var(--ink);color:#b9c7e6;font-size:.86rem;letter-spacing:.05em}
+.ticker .wrap{display:flex;gap:2rem;flex-wrap:wrap;padding:.7rem 0;justify-content:center}
+.ticker span b{color:var(--accent)}
+
+/* Sections */
+section{padding:clamp(2.6rem,5vw,4.4rem) 0}
+.sec-head{max-width:52rem;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.45rem,2.6vw,2.1rem)}
+.sec-head p{color:var(--muted);margin:0}
+.tag-line{
+  display:inline-block;color:var(--brand);font-weight:800;font-size:.82rem;
+  letter-spacing:.16em;margin-bottom:.5rem;
+}
+.alt{background:linear-gradient(180deg,#eef2fb,#e7edf9)}
+
+/* Cards */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(20,32,58,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#b9cbf7}
+.card h3{font-size:1.08rem;margin-bottom:.5rem}
+.card p{color:var(--muted);font-size:.94rem;margin:0}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e8f0ff,#dfe9ff);color:var(--brand);
+  font-weight:900;margin-bottom:.9rem;font-size:1.05rem;
+}
+
+/* Product filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+  padding:.42rem 1rem;border-radius:999px;cursor:pointer;font-size:.9rem;font-weight:600;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,109,246,.32)}
+.search-box{margin-left:auto;display:flex;gap:.5rem}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.92rem;
+  min-width:0;width:14rem;background:#fff;color:var(--text);
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,109,246,.16);outline:none}
+.prod{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.prod:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.prod .ph{position:relative;overflow:hidden;background:var(--paper-2)}
+.prod .ph img{aspect-ratio:3/2;object-fit:cover;width:100%;transition:transform .5s}
+.prod:hover .ph img{transform:scale(1.06)}
+.prod .body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.prod h3{font-size:1.05rem}
+.prod .meta{color:var(--muted);font-size:.88rem;margin-bottom:.7rem}
+.prod .price{font-weight:800;color:var(--accent-2);font-size:1.02rem;margin-top:auto}
+.mini-actions{display:flex;gap:.5rem;margin-top:1rem}
+.mini-actions button{
+  flex:1;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:.44rem;font-size:.86rem;cursor:pointer;font-weight:600;
+  transition:all .18s;
+}
+.mini-actions button:hover{border-color:var(--brand);color:var(--brand)}
+.mini-actions button.liked{background:#fff1f0;border-color:#ffb4ab;color:#d4380d}
+.mini-actions button.saved{background:#eef4ff;border-color:#9db9ff;color:var(--brand)}
+.empty{color:var(--muted);text-align:center;padding:2rem;font-size:.95rem}
+
+/* Story / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.split figure img{aspect-ratio:4/3;object-fit:cover}
+.ticks{list-style:none;padding:0;margin:1.2rem 0 0}
+.ticks li{position:relative;padding-left:1.7rem;margin-bottom:.6rem;color:var(--text)}
+.ticks li::before{
+  content:"◆";position:absolute;left:0;top:0;color:var(--brand);font-size:.82rem;
+}
+
+/* Timeline */
+.timeline{list-style:none;padding:0;margin:0;position:relative}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand),var(--accent))}
+.timeline li{position:relative;padding:0 0 1.4rem 2.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:.5rem;width:16px;height:16px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);box-shadow:0 0 0 4px rgba(47,109,246,.14);
+}
+.timeline time{font-weight:800;color:var(--brand);font-size:.88rem;letter-spacing:.04em}
+.timeline h3{font-size:1rem;margin:.15rem 0 .3rem}
+.timeline p{color:var(--muted);font-size:.93rem;margin:0}
+
+/* FAQ */
+.faq{max-width:60rem}
+.qa{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.qa summary{
+  cursor:pointer;padding:1rem 3rem 1rem 1.2rem;font-weight:700;color:var(--ink);
+  list-style:none;position:relative;transition:background .2s;
+}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{
+  content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  font-size:1.3rem;color:var(--brand);font-weight:700;transition:transform .2s;
+}
+.qa[open] summary{background:#f2f6ff}
+.qa[open] summary::after{content:"–"}
+.qa summary:hover{background:#f6f9ff}
+.qa .ans{padding:.2rem 1.2rem 1.1rem;color:var(--muted);font-size:.95rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#1d2f57,#2f6df6 78%);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta h2{color:#fff}
+.cta p{color:#d5e0f8;margin:0}
+.cta-form{display:flex;flex-direction:column;gap:.7rem}
+.cta-form input{
+  border:none;border-radius:12px;padding:.8rem 1rem;font-size:.95rem;width:100%;
+}
+.cta-form input:focus{outline:3px solid var(--accent)}
+.form-msg{font-size:.88rem;color:#ffe6b8;min-height:1.3em}
+
+/* Footer */
+footer.site{background:var(--ink);color:#a9b8d6;padding:clamp(2.2rem,4vw,3.2rem) 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+footer.site h4{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.45rem;font-size:.92rem}
+footer.site a{color:#b9c7e6}
+footer.site a:hover{color:#fff}
+.foot-brand p{font-size:.92rem;max-width:26em}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;
+}
+
+/* Utility floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(47,109,246,.45);
+  opacity:0;transform:translateY(12px);pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;transform:translateY(0);pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,24px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;z-index:90;opacity:0;pointer-events:none;transition:.28s;
+  box-shadow:var(--shadow-lg);max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Modal */
+.modal{position:fixed;inset:0;z-index:100;display:none;place-items:center;padding:1rem}
+.modal.open{display:grid}
+.modal .mask{position:absolute;inset:0;background:rgba(10,18,36,.62);backdrop-filter:blur(3px)}
+.modal .panel{
+  position:relative;background:#fff;border-radius:18px;padding:1.6rem;
+  width:min(100%,30rem);box-shadow:var(--shadow-lg);animation:pop .22s ease-out;
+}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+.modal .panel h3{margin-bottom:.6rem}
+.modal .panel p{color:var(--muted);font-size:.94rem}
+.modal-close{
+  position:absolute;right:.8rem;top:.8rem;border:none;background:#f1f4fb;color:var(--ink);
+  width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1.05rem;
+}
+.modal-close:hover{background:#e1e8f8}
+.modal .field{display:flex;flex-direction:column;gap:.5rem;margin-top:.8rem}
+.modal .field input,.modal .field textarea{
+  border:1px solid var(--line);border-radius:10px;padding:.65rem .9rem;font-size:.94rem;
+  font-family:inherit;resize:vertical;
+}
+.modal .field input:focus,.modal .field textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,109,246,.15)}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;margin:0;
+    background:rgba(18,29,53,.99);border-top:1px solid rgba(255,255,255,.12);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.main.open{max-height:70vh;overflow:auto}
+  nav.main ul{flex-direction:column;padding:.6rem 1rem 1rem}
+  nav.main a{padding:.7rem .6rem}
+  .split{grid-template-columns:1fr}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .hero-stats{gap:1.1rem}
+  .hero-stats b{font-size:1.28rem}
+  .foot-grid{grid-template-columns:1fr}
+  body{font-size:15.5px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="影牛官方官网首页">
+      <span class="mark" aria-hidden="true">影</span>影牛官方
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#brand">品牌基因</a></li>
+        <li><a href="#products">光影产品</a></li>
+        <li><a href="#solution">解决方案</a></li>
+        <li><a href="#cases">工程案例</a></li>
+        <li><a href="#news">影牛动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">影牛官方官网首页 · 光影科技品牌</span>
+        <h1 id="heroTitle">影牛，让每一束光<em>都能被精准掌控</em></h1>
+        <p class="lead">影牛官方官网首页是品牌对外展示与服务的统一入口。我们围绕影牛投影产品、影牛智能影视设备与影牛光影解决方案三条主线，为家庭影音、商业空间、展陈舞台与文旅夜游提供从选型、设计到交付运维的一体化支持。每一次调光、每一段成像、每一处色温曲线，都由影牛工程师与内容团队共同校准。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看影牛产品线</a>
+          <a class="btn btn-ghost" href="#contact">预约方案顾问</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12年</b><span>光影系统研发积累</span></div>
+          <div><b>3800+</b><span>落地项目与供货案例</span></div>
+          <div><b>62城</b><span>授权服务网点覆盖</span></div>
+          <div><b>24h</b><span>官方响应与远程诊断</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <span class="badge-float">2026 秋季新品 · 影牛 X9 系列</span>
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=1200&q=70"
+             alt="影牛官方官网首页展示的影牛影院光影系统在暗场环境中的沉浸式成像效果" loading="eager" width="1200" height="900">
+        <figcaption>影牛影院光影系统实拍：低照度环境下保持肤色准确与暗部层次</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="ticker" aria-label="影牛快讯">
+    <div class="wrap">
+      <span><b>快讯</b> 影牛 X9 系列智能主机开放官网预约体验</span>
+      <span><b>服务</b> 影牛官方售后新增夜间远程诊断通道</span>
+      <span><b>案例</b> 影牛文旅光影项目落成，夜间客流提升明显</span>
+    </div>
+  </div>
+
+  <!-- Brand -->
+  <section id="brand" aria-labelledby="brandTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag-line">品牌基因</span>
+        <h2 id="brandTitle">影牛是谁：把光学、算法与内容装进同一套系统</h2>
+        <p>影牛成立于 2014 年，是一家专注于光学成像与智能调光控制的品牌型企业。影牛官方官网首页所呈现的，不只是一份产品目录，更是一套关于「如何让光为内容服务」的完整方法论。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">光</div>
+          <h3>光学工程能力</h3>
+          <p>影牛自建光学实验室，覆盖镜头组匹配、色轮与光源效率、投射比测算等基础研究，确保影牛投影产品在不同投射距离与环境光条件下保持稳定的亮度与色彩表现，让亮度标称与实际观感一致。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">智</div>
+          <h3>智能调光算法</h3>
+          <p>影牛智能影视设备内置自适应调光引擎，可依据场景内容、环境照度与观看者位置实时调整输出曲线。系统支持多节点同步，避免大面积空间内出现亮度断层与色温跳变，让光影过渡自然连贯。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">服</div>
+          <h3>全周期服务体系</h3>
+          <p>从方案咨询、选型测算、安装调试到售后维保，影牛官方团队提供标准化流程与专属档案管理。每一次服务记录都会归档至影牛官方系统，客户可在官网提交工单并跟踪处理进度。</p>
+        </article>
+      </div>
+
+      <div class="split" style="margin-top:2.4rem">
+        <figure class="reveal">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1000&q=70"
+               alt="影牛工程师在实验室中调试影牛智能影视设备的光学成像与调光参数" loading="lazy" width="1000" height="750">
+        </figure>
+        <div class="reveal">
+          <h3>影牛的三条产品主线</h3>
+          <p>面向家庭用户，影牛提供客厅影院投影与落地式音响光影一体化套装；面向商业空间，影牛提供品牌门店、展厅与会议室的光影显示方案；面向文旅与舞台场景，影牛提供大尺度成像、投影映射与智能联动控制系统。</p>
+          <ul class="ticks">
+            <li>家庭影音线：影牛投影产品专注 4K 成像与低延迟画面同步</li>
+            <li>商业空间线：影牛光影解决方案强调空间氛围与品牌调性统一</li>
+            <li>文旅舞台线：影牛工程系统支持多机融合与长时间稳定运行</li>
+            <li>配件生态线：幕布、隐藏支架、遮光材料与线材的官方配套</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="alt" aria-labelledby="prodTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag-line">光影产品</span>
+        <h2 id="prodTitle">影牛产品矩阵：按使用场景选择合适的设备</h2>
+        <p>下列产品均可通过影牛官方渠道获取参数说明与技术支持。使用筛选与搜索可以快速缩小范围，标记「我喜欢」或「收藏」便于后续对比咨询。</p>
+      </div>
+
+      <div class="toolbar reveal">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="home" aria-pressed="false">家庭影音</button>
+        <button class="chip" data-filter="biz" aria-pressed="false">商业空间</button>
+        <button class="chip" data-filter="stage" aria-pressed="false">文旅舞台</button>
+        <div class="search-box">
+          <label class="sr" for="prodSearch">搜索影牛产品</label>
+          <input id="prodSearch" type="search" placeholder="输入型号或场景关键词…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="prodGrid" aria-live="polite">
+        <article class="prod" data-cat="home" data-key="X9 影院 智能 投影 4K">
+          <div class="ph">
+            <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=800&q=70"
+                 alt="影牛 X9 家庭影院投影主机与幕布组合的客厅安装效果" loading="lazy" width="800" height="533">
+          </div>
+          <div class="body">
+            <h3>影牛 X9 家庭影院投影主机</h3>
+            <p class="meta">4K 成像 · 低延迟模式 · 自动校准</p>
+            <p class="price">预约体验 · 官方指导价 ￥12,980 起</p>
+            <div class="mini-actions">
+              <button class="like" type="button">♡ 我喜欢 <span data-count="128">128</span></button>
+              <button class="save" type="button" data-product="影牛 X9 家庭影院投影主机">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="home" data-key="F3 智能 调光 客厅 套装">
+          <div class="ph">
+            <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=800&q=70"
+                 alt="影牛 F3 智能调光套装在客厅环境中实现氛围灯光与屏幕同步的实景" loading="lazy" width="800" height="533">
+          </div>
+          <div class="body">
+            <h3>影牛 F3 智能调光套装</h3>
+            <p class="meta">氛围联动 · 色温可调 · 一键场景</p>
+            <p class="price">官方指导价 ￥3,680</p>
+            <div class="mini-actions">
+              <button class="like" type="button">♡ 我喜欢 <span data-count="96">96</span></button>
+              <button class="save" type="button" data-product="影牛 F3 智能调光套装">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="biz" data-key="M6 商用 展厅 投影 显示">
+          <div class="ph">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=70"
+                 alt="影牛 M6 商用投影设备在品牌展厅中形成大画面展示的现场照片" loading="lazy" width="800" height="533">
+          </div>
+          <div class="body">
+            <h3>影牛 M6 商用显示投影</h3>
+            <p class="meta">高亮度 · 7×24 运行 · 远程管理</p>
+            <p class="price">官方指导价 ￥21,600</p>
+            <div class="mini-actions">
+              <button class="like" type="button">♡ 我喜欢 <span data-count="74">74</span></button>
+              <button class="save" type="button" data-product="影牛 M6 商用显示投影">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="biz" data-key="S2 会议 空间 联动 控制">
+          <div class="ph">
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=70"
+                 alt="影牛 S2 会议空间光影联动控制终端在会议室桌面上的安装细节" loading="lazy" width="800" height="533">
+          </div>
+          <div class="body">
+            <h3>影牛 S2 会议空间联动终端</h3>
+            <p class="meta">多源切换 · 场景预设 · 静音散热</p>
+            <p class="price">官方指导价 ￥8,900</p>
+            <div class="mini-actions">
+              <button class="like" type="button">♡ 我喜欢 <span data-count="58">58</span></button>
+              <button class="save" type="button" data-product="影牛 S2 会议空间联动终端">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="stage" data-key="Z1 文旅 成像 映射 舞台">
+          <div class="ph">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70"
+                 alt="影牛 Z1 文旅成像系统在夜间舞台演出中呈现的大尺度光影映射画面" loading="lazy" width="800" height="533">
+          </div>
+          <div class="body">
+            <h3>影牛 Z1 文旅成像系统</h3>
+            <p class="meta">多机融合 · 边缘校正 · 防护等级 IP54</p>
+            <p class="price">工程报价 · 按项目核算</p>
+            <div class="mini-actions">
+              <button class="like" type="button">♡ 我喜欢 <span data-count="143">143</span></button>
+              <button class="save" type="button" data-product="影牛 Z1 文旅成像系统">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="stage" data-key="W5 舞台 控制 光影 同步">
+          <div class="ph">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=70"
+                 alt="影牛 W5 舞台光影控制台在演出后台进行节目时序编排的操作场景" loading="lazy" width="800" height="533">
+          </div>
+          <div class="body">
+            <h3>影牛 W5 舞台光影控制台</h3>
+            <p class="meta">时序编排 · 双机热备 · 毫秒级同步</p>
+            <p class="price">工程报价 · 含调试服务</p>
+            <div class="mini-actions">
+              <button class="like" type="button">♡ 我喜欢 <span data-count="87">87</span></button>
+              <button class="save" type="button" data-product="影牛 W5 舞台光影控制台">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有找到匹配的产品，试试「影院」「商用」「文旅」等关键词。</p>
+    </div>
+  </section>
+
+  <!-- Solution -->
+  <section id="solution" aria-labelledby="solTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag-line">解决方案</span>
+        <h2 id="solTitle">从需求梳理到长期运维，影牛的四步交付方法</h2>
+        <p>影牛光影解决方案不追求堆叠设备，而是先理解空间、内容与使用方式，再决定光应该如何出现。以下流程在影牛官方项目中长期沿用。</p>
+      </div>
+
+      <div class="grid grid-4">
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>现场勘测与需求访谈</h3>
+          <p>工程师实地测量投射距离、环境照度、墙面材质与观看视角，同时与运营方确认内容形态、节目单与日常维护习惯，形成可执行的基础参数表。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>方案设计与模拟测算</h3>
+          <p>基于勘测数据完成机位排布、亮度估算与融合区域规划，输出设备清单与效果示意图。复杂项目会进行临时场地搭建，验证实际成像与色彩还原。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>施工安装与联合调试</h3>
+          <p>影牛团队或授权服务商按标准工艺完成吊装、走线、骨架加固与系统联调，逐台校准几何、色彩与亮度一致性，确保拼接处无明显缝隙与色差。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">04</div>
+          <h3>交付培训与长期维护</h3>
+          <p>交付完整的操作手册与应急预案，对值班人员开展实操培训。影牛官方系统提供设备档案、耗材更换提醒与远程诊断，减少突发停机的可能。</p>
+        </article>
+      </div>
+
+      <div class="split" style="margin-top:2.4rem">
+        <div class="reveal">
+          <h3>为什么选择影牛官方渠道</h3>
+          <p>市场上同名产品存在来源不一的情况，影牛官方官网首页提醒用户：正品影牛设备应具备官网可查的序列号、完整的质保凭证以及授权服务网点支持。通过官方渠道采购，可获得原厂配件、固件升级与专属工程师对接。</p>
+          <ul class="ticks">
+            <li>设备序列号官网可验，杜绝翻新与拼装机器</li>
+            <li>原厂配件与耗材供应，保障长期运行一致性</li>
+            <li>固件持续更新，功能与画质优化及时下发</li>
+            <li>专属服务档案，维修记录与调试参数可追溯</li>
+          </ul>
+        </div>
+        <figure class="reveal">
+          <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=1000&q=70"
+               alt="影牛工程师在控制台前对影牛光影系统进行多机融合与色彩一致性校准" loading="lazy" width="1000" height="750">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cases -->
+  <section id="cases" class="alt" aria-labelledby="caseTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag-line">工程案例</span>
+        <h2 id="caseTitle">影牛光影解决方案的落地样本</h2>
+        <p>以下案例涵盖城市展馆、商业街区、影院改造与文旅夜游场景，均由影牛官方或授权服务团队参与设计与交付。</p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card reveal">
+          <h3>城市音乐厅大厅沉浸式导览</h3>
+          <p>项目采用影牛 Z1 文旅成像系统 6 台机组进行环形融合，配合影牛 W5 控制台实现节目单自动运行。大厅在非演出时段转为光影导览，观众可沿动线观看城市影像叙事。系统运行半年，单场节目切换时间压缩至设定值以内。</p>
+        </article>
+        <article class="card reveal">
+          <h3>商业街区品牌光影墙改造</h3>
+          <p>街区外墙面积较大且受环境光干扰，影牛团队选用 M6 商用显示投影并加装定制遮光结构，通过定期亮度测算保持夜间画面识别度。运营方借助影牛官方远程管理平台统一巡检多台设备状态。</p>
+        </article>
+        <article class="card reveal">
+          <h3>老影院升级为多功能影厅</h3>
+          <p>原有影厅层高有限、幕布尺寸受限。影牛工程师重新规划机位与幕布位置，采用影牛 X9 直投方案并搭配 F3 智能调光套装，使影厅在放映、演出与活动三种模式间快速切换，兼顾观影与活动承办。</p>
+        </article>
+        <article class="card reveal">
+          <h3>文旅小镇夜游灯光叙事</h3>
+          <p>小镇河道沿线节点分散，供电与布线条件复杂。影牛团队以分区控制思路完成部署，利用低功耗智能节点降低日常能耗，并通过统一时间轴实现船行视角下的光影节奏变化，演出季维护由当地授权网点承接。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag-line">影牛动态</span>
+        <h2 id="newsTitle">品牌资讯与活动预告</h2>
+        <p>影牛官方官网首页持续更新产品发布、技术分享与线下体验活动信息，欢迎收藏本页以便及时查看。</p>
+      </div>
+
+      <ol class="timeline">
+        <li class="reveal">
+          <time datetime="2026-12-03">2026 年 12 月</time>
+          <h3>影牛 X9 系列开启官网预约体验</h3>
+          <p>用户可通过官网提交预约信息，选择就近授权体验点进行实机演示。体验内容包含暗场成像对比、低延迟游戏模式与自动校准流程演示。</p>
+        </li>
+        <li class="reveal">
+          <time datetime="2026-10-18">2026 年 10 月</time>
+          <h3>影牛智能调光引擎完成第六轮迭代</h3>
+          <p>新版引擎优化了多节点同步策略，在大空间连续布光场景中降低了亮度断层出现的概率，同时改善了低照度环境下的暗部层次保留能力。</p>
+        </li>
+        <li class="reveal">
+          <time datetime="2026-08-30">2026 年 8 月</time>
+          <h3>影牛官方售后新增夜间远程诊断通道</h3>
+          <p>针对文旅与商业客户夜间运营特点，影牛官方开通夜间响应时段，工程师可通过加密远程连接查看设备日志，快速判断是否为供电、信号或光学部件问题。</p>
+        </li>
+        <li class="reveal">
+          <time datetime="2026-07-12">2026 年 7 月</time>
+          <h3>影牛工程师沙龙聚焦大尺度多机融合</h3>
+          <p>来自影牛研发、工程与内容团队的技术人员围绕现场贴图、边缘校正与设备寿命管理展开讨论，并将部分实用经验整理为公开技术文档供授权服务商查阅。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="tag-line">常见问答</span>
+        <h2 id="faqTitle">关于影牛产品与服务的常见疑问</h2>
+        <p>点击问题可展开查看解答，更多细节可提交工单或致电影牛官方客服。</p>
+      </div>
+
+      <div class="faq">
+        <details class="qa" open>
+          <summary>影牛投影产品适合多大的空间使用？</summary>
+          <div class="ans">取决于投射比、幕布尺寸与环境照度。影牛官方会在方案阶段根据房间长度、可安装机位与观看距离做测算，避免出现画面过小或亮度不足的情况。家庭客厅一般需要预留稳定的吊装与走线空间，具体数值可参考产品参数页。</div>
+        </details>
+        <details class="qa">
+          <summary>如何确认我购买的影牛设备是官方正品？</summary>
+          <div class="ans">每台影牛设备在机身与包装上都有唯一序列号，可在影牛官方官网首页提交校验。通过官方门店或授权服务网点采购的设备，会同步生成服务档案与质保凭证；如序列号无法匹配，请及时联系官方客服核查。</div>
+        </details>
+        <details class="qa">
+          <summary>影牛智能调光套装能与其他品牌灯光共存吗？</summary>
+          <div class="ans">影牛 F3 套装提供常见的控制协议接口与场景触发方式，可在既有照明系统基础上叠加使用。实际联调需确认控制协议、供电容量与信号线布局，建议由影牛工程师或授权服务商完成接入与测试，避免干扰原有回路。</div>
+        </details>
+        <details class="qa">
+          <summary>工程类项目的交付周期一般是多久？</summary>
+          <div class="ans">周期受规模、现场条件与内容制作难度影响。常规展厅或会议空间通常在勘测完成后进入设计确认与设备排期；大型文旅项目涉及多机融合与联合调试，需要预留更充分的现场联排时间。影牛官方会在合同阶段给出节点计划。</div>
+        </details>
+        <details class="qa">
+          <summary>设备出现异常时可以远程处理吗？</summary>
+          <div class="ans">若涉及信号输入、参数配置或运行日志判断，影牛工程师可通过加密远程连接进行诊断。涉及光学部件、光源模块或供电硬件的问题，则需安排现场检修。夜间通道主要面向持续运营类客户开放。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / Contact -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta reveal">
+        <div>
+          <span class="tag-line" style="color:#ffe6b8">联系咨询</span>
+          <h2 id="contactTitle">把您的空间、内容与预算告诉我们</h2>
+          <p>无论是家庭客厅影院、商业空间展示，还是文旅夜游项目，影牛官方顾问都会先了解使用场景与长期运维安排，再给出设备配置与实施建议。提交后，我们会在一个工作日内与您联系。</p>
+        </div>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <label class="sr" for="name">您的称呼</label>
+          <input id="name" name="name" type="text" placeholder="您的称呼" required>
+          <label class="sr" for="phone">联系方式</label>
+          <input id="phone" name="phone" type="tel" placeholder="手机号或邮箱" required>
+          <button class="btn btn-primary" type="submit">提交咨询需求</button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <h4>影牛官方</h4>
+      <p>影牛官方官网首页，聚焦影牛品牌光影解决方案、影牛投影产品与影牛智能影视设备，为家庭、商业与文旅场景提供从设计到运维的光影支持。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#brand">品牌基因</a></li>
+        <li><a href="#products">光影产品</a></li>
+        <li><a href="#solution">解决方案</a></li>
+        <li><a href="#cases">工程案例</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>客户服务</h4>
+      <ul>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">预约顾问</a></li>
+        <li><a href="#news">服务公告</a></li>
+        <li><a href="#top">返回顶部</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>版权与声明</h4>
+      <ul>
+        <li>影牛官方官网首页 · 品牌展示</li>
+        <li>页面信息以官方发布为准</li>
+        <li>备案信息：影牛网络服务中心</li>
+        <li>服务时间：周一至周日 9:00–21:00</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 影牛官方 · 保留所有权利</span>
+    <span><a href="#top">影牛官方官网首页</a> · 影牛品牌 · 光影解决方案</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="mask" data-close></div>
+  <div class="panel">
+    <button class="modal-close" data-close aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">提交咨询信息</h3>
+    <p id="modalText">填写后，影牛官方顾问将与您确认产品选型与实施方案。</p>
+    <form class="field" id="modalForm" novalidate>
+      <label class="sr" for="mName">称呼</label>
+      <input id="mName" type="text" placeholder="您的称呼" required>
+      <label class="sr" for="mPhone">联系方式</label>
+      <input id="mPhone" type="tel" placeholder="手机号或邮箱" required>
+      <label class="sr" for="mNote">需求说明</label>
+      <textarea id="mNote" rows="3" placeholder="例如：客厅影院、展厅改造、文旅夜游等"></textarea>
+      <button class="btn btn-primary" type="submit">确认提交</button>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"影牛官方",
+  "alternateName":"影牛",
+  "url":"https://www.yingniu-official.example/",
+  "description":"影牛官方官网首页，聚焦影牛品牌光影解决方案与智能影视设备，提供影牛投影产品、影牛智能调光系统与工程服务。",
+  "foundingDate":"2014",
+  "areaServed":"CN",
+  "knowsAbout":["影牛投影产品","影牛智能影视设备","影牛光影解决方案","智能调光控制"],
+  "contactPoint":[{
+    "@type":"ContactPoint",
+    "contactType":"customer service",
+    "telephone":"+86-400-000-0000",
+    "availableLanguage":["zh-CN"],
+    "hoursAvailable":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"09:00","closes":"21:00"}
+  }]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"影牛官方官网首页",
+  "url":"https://www.yingniu-official.example/",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"影牛官方"}
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '收起' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '菜单';
+    }
+  });
+
+  /* Active nav on scroll */
+  var links = Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); })
+                      .filter(Boolean);
+  function setActive(){
+    var pos = window.scrollY + 120;
+    var cur = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= pos) cur = s; });
+    links.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + cur.id);
+    });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* Product filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var prods = Array.prototype.slice.call(document.querySelectorAll('#prodGrid .prod'));
+  var search = document.getElementById('prodSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var visible = 0;
+    prods.forEach(function(p){
+      var catOk = currentFilter === 'all' || p.dataset.cat === currentFilter;
+      var text = (p.dataset.key + ' ' + p.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      p.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      currentFilter = c.dataset.filter;
+      applyFilter();
+      toast('已筛选：' + c.textContent);
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* Like / Save */
+  document.getElementById('prodGrid').addEventListener('click', function(e){
+    var like = e.target.closest('button.like');
+    if(like){
+      var span = like.querySelector('[data-count]');
+      var n = parseInt(span.dataset.count, 10);
+      var on = like.classList.toggle('liked');
+      span.textContent = on ? n + 1 : n;
+      like.setAttribute('aria-pressed', on ? 'true' : 'false');
+      toast(on ? '已标记喜欢，感谢支持影牛' : '已取消喜欢');
+      return;
+    }
+    var save = e.target.closest('button.save');
+    if(save){
+      var saved = save.classList.toggle('saved');
+      save.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      save.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      toast(saved ? '已收藏：' + save.dataset.product : '已取消收藏');
+    }
+  });
+
+  /* Reveal on scroll */
+  var revs = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:0.12});
+    revs.forEach(function(r){ io.observe(r); });
+  } else {
+    revs.forEach(function(r){ r.classList.add('in'); });
+  }
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Modal */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  var lastFocus = null;
+
+  function openModal(title, text){
+    lastFocus = document.activeElement;
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    var first = modal.querySelector('input');
+    if(first) setTimeout(function(){ first.focus(); }, 60);
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    document.body.style.overflow = '';
+    if(lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  modal.addEventListener('click', function(e){
+    if(e.target.hasAttribute('data-close') || e.target.closest('[data-close]')) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+
+  document.querySelectorAll('.btn-ghost').forEach(function(a){
+    a.addEventListener('click', function(e){
+      e.preventDefault();
+      openModal('预约影牛方案顾问', '请留下您的称呼与联系方式，影牛官方顾问将在一个工作日内与您确认需求与场地条件。');
+    });
+  });
+
+  /* CTA form */
+  var ctaForm = document.getElementById('ctaForm');
+  var formMsg = document.getElementById('formMsg');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var phone = document.getElementById('phone').value.trim();
+    if(!name || !phone){
+      formMsg.textContent = '请填写称呼与联系方式后再提交。';
+      return;
+    }
+    formMsg.textContent = '已收到您的信息，影牛官方顾问将尽快与您联系。';
+    ctaForm.reset();
+    toast('咨询需求已提交');
+  });
+
+  /* Modal form */
+  var modalForm = document.getElementById('modalForm');
+  modalForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var n = document.getElementById('mName').value.trim();
+    var p = document.getElementById('mPhone').value.trim();
+    if(!n || !p){
+      modalText.textContent = '请先填写称呼与联系方式。';
+      return;
+    }
+    modalForm.reset();
+    closeModal();
+    toast('预约已提交，感谢关注影牛官方');
+  });
+})();
+</script>
+</body>
+</html>
